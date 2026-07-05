@@ -1,0 +1,361 @@
+﻿Datum;Maschine;Auftrag;Produkt;Schicht;Produktionsmenge;Ausschuss;Stillstandszeit (min);Fehlerart;Energieverbrauch (kWh);Status;Geplante-Produktionszeit (min);Gutmenge;Ausschussquote (%);Verfügbarkeit (%);Energie-pro-Stück (kWh);OEE-einfach (%)
+2026-06-01;M1;A-1001;Teil A;Früh;1238;20;17;Kein Fehler;393,5;Abgeschlossen;480;1218;1,6%;96,5%;0,318;94,9%
+2026-06-01;M1;A-1002;Teil A;Spät;1115;18;37;Kein Fehler;347,8;Abgeschlossen;480;1097;1,6%;92,3%;0,312;90,8%
+2026-06-01;M1;A-1003;Teil A;Nacht;1253;37;44;Kein Fehler;339,4;Abgeschlossen;480;1216;3,0%;90,8%;0,271;88,2%
+2026-06-01;M2;A-1004;Teil B;Früh;838;51;90;Softwarefehler;250,0;Abgeschlossen;480;787;6,1%;81,3%;0,298;76,3%
+2026-06-01;M2;A-1005;Teil B;Spät;714;66;99;Wartung;270,8;Offen;480;648;9,2%;79,4%;0,379;72,0%
+2026-06-01;M2;A-1006;Teil B;Nacht;819;74;101;Wartung;273,2;Abgeschlossen;480;745;9,0%;79,0%;0,334;71,8%
+2026-06-01;M3;A-1007;Teil C;Früh;956;57;30;Softwarefehler;255,3;Abgeschlossen;480;899;6,0%;93,8%;0,267;88,2%
+2026-06-01;M3;A-1008;Teil C;Spät;1169;42;67;Softwarefehler;373,3;Abgeschlossen;480;1127;3,6%;86,0%;0,319;83,0%
+2026-06-01;M3;A-1009;Teil C;Nacht;957;30;40;Sensorfehler;319,3;In Bearbeitung;480;927;3,1%;91,7%;0,334;88,8%
+2026-06-01;M4;A-1010;Teil D;Früh;961;39;27;Kein Fehler;261,1;Abgeschlossen;480;922;4,1%;94,4%;0,272;90,5%
+2026-06-01;M4;A-1011;Teil D;Spät;1018;40;60;Materialfehler;303,8;In Bearbeitung;480;978;3,9%;87,5%;0,298;84,1%
+2026-06-01;M4;A-1012;Teil D;Nacht;926;39;88;Bedienfehler;301,8;In Bearbeitung;480;887;4,2%;81,7%;0,326;78,2%
+2026-06-02;M1;A-1013;Teil A;Früh;1347;44;18;Kein Fehler;419,4;Abgeschlossen;480;1303;3,3%;96,3%;0,311;93,1%
+2026-06-02;M1;A-1014;Teil A;Spät;1330;38;14;Materialfehler;347,6;Abgeschlossen;480;1292;2,9%;97,1%;0,261;94,3%
+2026-06-02;M1;A-1015;Teil A;Nacht;1150;45;10;Kein Fehler;306,5;Offen;480;1105;3,9%;97,9%;0,267;94,1%
+2026-06-02;M2;A-1016;Teil B;Früh;796;65;75;Softwarefehler;262,0;In Bearbeitung;480;731;8,2%;84,4%;0,329;77,5%
+2026-06-02;M2;A-1017;Teil B;Spät;1008;86;77;Sensorfehler;305,7;Offen;480;922;8,5%;84,0%;0,303;76,8%
+2026-06-02;M2;A-1018;Teil B;Nacht;784;69;75;Wartung;232,4;Offen;480;715;8,8%;84,4%;0,296;76,9%
+2026-06-02;M3;A-1019;Teil C;Früh;1143;34;26;Sensorfehler;309,5;In Bearbeitung;480;1109;3,0%;94,6%;0,271;91,8%
+2026-06-02;M3;A-1020;Teil C;Spät;1057;30;30;Materialfehler;344,3;Abgeschlossen;480;1027;2,8%;93,8%;0,326;91,1%
+2026-06-02;M3;A-1021;Teil C;Nacht;909;47;33;Softwarefehler;322,9;Abgeschlossen;480;862;5,2%;93,1%;0,355;88,3%
+2026-06-02;M4;A-1022;Teil D;Früh;1028;64;45;Sensorfehler;317,8;Offen;480;964;6,2%;90,6%;0,309;85,0%
+2026-06-02;M4;A-1023;Teil D;Spät;994;35;77;Kein Fehler;290,1;Abgeschlossen;480;959;3,5%;84,0%;0,292;81,0%
+2026-06-02;M4;A-1024;Teil D;Nacht;931;38;27;Softwarefehler;237,4;In Bearbeitung;480;893;4,1%;94,4%;0,255;90,5%
+2026-06-03;M1;A-1025;Teil A;Früh;1158;26;41;Kein Fehler;388,5;In Bearbeitung;480;1132;2,2%;91,5%;0,335;89,4%
+2026-06-03;M1;A-1026;Teil A;Spät;1206;22;22;Materialfehler;344,4;Abgeschlossen;480;1184;1,8%;95,4%;0,286;93,7%
+2026-06-03;M1;A-1027;Teil A;Nacht;1082;42;13;Softwarefehler;341,2;Abgeschlossen;480;1040;3,9%;97,3%;0,315;93,5%
+2026-06-03;M2;A-1028;Teil B;Früh;997;87;79;Sensorfehler;351,8;Abgeschlossen;480;910;8,7%;83,5%;0,353;76,3%
+2026-06-03;M2;A-1029;Teil B;Spät;1275;103;64;Wartung;458,4;Offen;480;1172;8,1%;86,7%;0,360;79,7%
+2026-06-03;M2;A-1030;Teil B;Nacht;981;60;85;Materialfehler;306,5;Abgeschlossen;480;921;6,1%;82,3%;0,312;77,3%
+2026-06-03;M3;A-1031;Teil C;Früh;1136;28;49;Sensorfehler;378,5;In Bearbeitung;480;1108;2,5%;89,8%;0,333;87,6%
+2026-06-03;M3;A-1032;Teil C;Spät;1048;54;60;Materialfehler;293,7;Abgeschlossen;480;994;5,2%;87,5%;0,280;83,0%
+2026-06-03;M3;A-1033;Teil C;Nacht;830;23;59;Kein Fehler;262,1;Abgeschlossen;480;807;2,8%;87,7%;0,316;85,3%
+2026-06-03;M4;A-1034;Teil D;Früh;1079;36;85;Kein Fehler;368,2;Abgeschlossen;480;1043;3,3%;82,3%;0,341;79,5%
+2026-06-03;M4;A-1035;Teil D;Spät;1086;79;35;Bedienfehler;343,4;Abgeschlossen;480;1007;7,3%;92,7%;0,316;86,0%
+2026-06-03;M4;A-1036;Teil D;Nacht;975;70;60;Kein Fehler;289,4;Offen;480;905;7,2%;87,5%;0,297;81,2%
+2026-06-04;M1;A-1037;Teil A;Früh;1375;43;29;Softwarefehler;402,2;In Bearbeitung;480;1332;3,1%;94,0%;0,293;91,0%
+2026-06-04;M1;A-1038;Teil A;Spät;1257;28;44;Kein Fehler;434,0;In Bearbeitung;480;1229;2,2%;90,8%;0,345;88,8%
+2026-06-04;M1;A-1039;Teil A;Nacht;1066;27;33;Kein Fehler;349,6;Abgeschlossen;480;1039;2,5%;93,1%;0,328;90,8%
+2026-06-04;M2;A-1040;Teil B;Früh;1194;85;125;Bedienfehler;360,2;In Bearbeitung;480;1109;7,1%;74,0%;0,302;68,7%
+2026-06-04;M2;A-1041;Teil B;Spät;970;99;68;Sensorfehler;351,9;Abgeschlossen;480;871;10,2%;85,8%;0,363;77,1%
+2026-06-04;M2;A-1042;Teil B;Nacht;953;80;119;Wartung;316,8;In Bearbeitung;480;873;8,4%;75,2%;0,332;68,9%
+2026-06-04;M3;A-1043;Teil C;Früh;1173;31;42;Sensorfehler;355,2;Abgeschlossen;480;1142;2,6%;91,3%;0,303;88,8%
+2026-06-04;M3;A-1044;Teil C;Spät;1113;28;60;Kein Fehler;396,2;In Bearbeitung;480;1085;2,5%;87,5%;0,356;85,3%
+2026-06-04;M3;A-1045;Teil C;Nacht;961;46;48;Kein Fehler;338,7;Abgeschlossen;480;915;4,8%;90,0%;0,352;85,7%
+2026-06-04;M4;A-1046;Teil D;Früh;1229;48;65;Kein Fehler;435,9;Abgeschlossen;480;1181;3,9%;86,5%;0,355;83,1%
+2026-06-04;M4;A-1047;Teil D;Spät;1054;78;72;Bedienfehler;361,9;In Bearbeitung;480;976;7,4%;85,0%;0,343;78,7%
+2026-06-04;M4;A-1048;Teil D;Nacht;1019;32;72;Bedienfehler;390,4;Abgeschlossen;480;987;3,1%;85,0%;0,383;82,3%
+2026-06-05;M1;A-1049;Teil A;Früh;1373;33;25;Bedienfehler;368,0;Abgeschlossen;480;1340;2,4%;94,8%;0,268;92,5%
+2026-06-05;M1;A-1050;Teil A;Spät;1121;31;39;Bedienfehler;315,3;Offen;480;1090;2,8%;91,9%;0,281;89,3%
+2026-06-05;M1;A-1051;Teil A;Nacht;1126;30;35;Wartung;337,6;In Bearbeitung;480;1096;2,7%;92,7%;0,300;90,2%
+2026-06-05;M2;A-1052;Teil B;Früh;1076;79;123;Kein Fehler;377,1;In Bearbeitung;480;997;7,3%;74,4%;0,350;68,9%
+2026-06-05;M2;A-1053;Teil B;Spät;971;51;88;Materialfehler;359,4;Abgeschlossen;480;920;5,3%;81,7%;0,370;77,4%
+2026-06-05;M2;A-1054;Teil B;Nacht;780;49;128;Kein Fehler;341,8;Abgeschlossen;480;731;6,3%;73,3%;0,438;68,7%
+2026-06-05;M3;A-1055;Teil C;Früh;1097;59;68;Bedienfehler;365,4;Abgeschlossen;480;1038;5,4%;85,8%;0,333;81,2%
+2026-06-05;M3;A-1056;Teil C;Spät;1145;59;45;Kein Fehler;356,1;In Bearbeitung;480;1086;5,2%;90,6%;0,311;86,0%
+2026-06-05;M3;A-1057;Teil C;Nacht;842;35;45;Kein Fehler;291,9;Abgeschlossen;480;807;4,2%;90,6%;0,347;86,9%
+2026-06-05;M4;A-1058;Teil D;Früh;1152;56;58;Wartung;343,1;Abgeschlossen;480;1096;4,9%;87,9%;0,298;83,6%
+2026-06-05;M4;A-1059;Teil D;Spät;859;44;61;Materialfehler;295,8;Abgeschlossen;480;815;5,1%;87,3%;0,344;82,8%
+2026-06-05;M4;A-1060;Teil D;Nacht;998;43;30;Bedienfehler;270,1;Abgeschlossen;480;955;4,3%;93,8%;0,271;89,7%
+2026-06-06;M1;A-1061;Teil A;Früh;1316;51;25;Kein Fehler;384,2;Abgeschlossen;480;1265;3,9%;94,8%;0,292;91,1%
+2026-06-06;M1;A-1062;Teil A;Spät;1260;39;14;Wartung;381,5;Abgeschlossen;480;1221;3,1%;97,1%;0,303;94,1%
+2026-06-06;M1;A-1063;Teil A;Nacht;1150;27;35;Materialfehler;302,0;Abgeschlossen;480;1123;2,3%;92,7%;0,263;90,5%
+2026-06-06;M2;A-1064;Teil B;Früh;795;84;77;Wartung;303,6;Abgeschlossen;480;711;10,6%;84,0%;0,382;75,1%
+2026-06-06;M2;A-1065;Teil B;Spät;1070;88;70;Wartung;410,0;Offen;480;982;8,2%;85,4%;0,383;78,4%
+2026-06-06;M2;A-1066;Teil B;Nacht;864;69;119;Wartung;332,1;Abgeschlossen;480;795;8,0%;75,2%;0,384;69,2%
+2026-06-06;M3;A-1067;Teil C;Früh;1130;40;53;Kein Fehler;358,9;Abgeschlossen;480;1090;3,5%;89,0%;0,318;85,8%
+2026-06-06;M3;A-1068;Teil C;Spät;1011;54;29;Kein Fehler;329,7;Abgeschlossen;480;957;5,3%;94,0%;0,326;88,9%
+2026-06-06;M3;A-1069;Teil C;Nacht;1115;38;34;Bedienfehler;336,4;Abgeschlossen;480;1077;3,4%;92,9%;0,302;89,8%
+2026-06-06;M4;A-1070;Teil D;Früh;1086;73;46;Sensorfehler;365,8;In Bearbeitung;480;1013;6,7%;90,4%;0,337;84,3%
+2026-06-06;M4;A-1071;Teil D;Spät;903;46;68;Softwarefehler;331,6;Abgeschlossen;480;857;5,1%;85,8%;0,367;81,5%
+2026-06-06;M4;A-1072;Teil D;Nacht;1086;72;89;Wartung;346,9;Abgeschlossen;480;1014;6,6%;81,5%;0,319;76,1%
+2026-06-07;M1;A-1073;Teil A;Früh;1301;35;34;Materialfehler;343,9;Abgeschlossen;480;1266;2,7%;92,9%;0,264;90,4%
+2026-06-07;M1;A-1074;Teil A;Spät;1336;62;11;Materialfehler;325,7;Abgeschlossen;480;1274;4,6%;97,7%;0,244;93,2%
+2026-06-07;M1;A-1075;Teil A;Nacht;1071;23;39;Kein Fehler;357,1;Abgeschlossen;480;1048;2,1%;91,9%;0,333;89,9%
+2026-06-07;M2;A-1076;Teil B;Früh;972;66;108;Sensorfehler;389,5;Abgeschlossen;480;906;6,8%;77,5%;0,401;72,2%
+2026-06-07;M2;A-1077;Teil B;Spät;971;64;99;Kein Fehler;344,3;In Bearbeitung;480;907;6,6%;79,4%;0,355;74,1%
+2026-06-07;M2;A-1078;Teil B;Nacht;879;59;74;Materialfehler;334,8;Abgeschlossen;480;820;6,7%;84,6%;0,381;78,9%
+2026-06-07;M3;A-1079;Teil C;Früh;1119;62;41;Kein Fehler;384,1;Abgeschlossen;480;1057;5,5%;91,5%;0,343;86,4%
+2026-06-07;M3;A-1080;Teil C;Spät;1075;52;31;Softwarefehler;357,6;Abgeschlossen;480;1023;4,8%;93,5%;0,333;89,0%
+2026-06-07;M3;A-1081;Teil C;Nacht;1036;34;70;Materialfehler;330,1;Offen;480;1002;3,3%;85,4%;0,319;82,6%
+2026-06-07;M4;A-1082;Teil D;Früh;1188;78;35;Bedienfehler;361,6;Abgeschlossen;480;1110;6,6%;92,7%;0,304;86,6%
+2026-06-07;M4;A-1083;Teil D;Spät;1068;56;28;Sensorfehler;362,7;In Bearbeitung;480;1012;5,2%;94,2%;0,340;89,2%
+2026-06-07;M4;A-1084;Teil D;Nacht;927;57;78;Materialfehler;345,4;Offen;480;870;6,1%;83,8%;0,373;78,6%
+2026-06-08;M1;A-1085;Teil A;Früh;1183;50;44;Kein Fehler;344,9;Offen;480;1133;4,2%;90,8%;0,292;87,0%
+2026-06-08;M1;A-1086;Teil A;Spät;1206;55;27;Kein Fehler;363,3;Abgeschlossen;480;1151;4,6%;94,4%;0,301;90,1%
+2026-06-08;M1;A-1087;Teil A;Nacht;1107;36;11;Kein Fehler;291,9;Abgeschlossen;480;1071;3,3%;97,7%;0,264;94,5%
+2026-06-08;M2;A-1088;Teil B;Früh;1005;89;90;Materialfehler;319,9;Abgeschlossen;480;916;8,9%;81,3%;0,318;74,1%
+2026-06-08;M2;A-1089;Teil B;Spät;790;81;126;Bedienfehler;268,1;Offen;480;709;10,3%;73,8%;0,339;66,2%
+2026-06-08;M2;A-1090;Teil B;Nacht;883;63;86;Materialfehler;310,2;Abgeschlossen;480;820;7,1%;82,1%;0,351;76,2%
+2026-06-08;M3;A-1091;Teil C;Früh;1119;43;60;Bedienfehler;311,1;Abgeschlossen;480;1076;3,8%;87,5%;0,278;84,1%
+2026-06-08;M3;A-1092;Teil C;Spät;1165;73;59;Bedienfehler;384,7;Abgeschlossen;480;1092;6,3%;87,7%;0,330;82,2%
+2026-06-08;M3;A-1093;Teil C;Nacht;1078;69;62;Materialfehler;307,7;Abgeschlossen;480;1009;6,4%;87,1%;0,285;81,5%
+2026-06-08;M4;A-1094;Teil D;Früh;1084;67;21;Kein Fehler;268,8;Abgeschlossen;480;1017;6,2%;95,6%;0,248;89,7%
+2026-06-08;M4;A-1095;Teil D;Spät;1123;66;36;Bedienfehler;332,0;Abgeschlossen;480;1057;5,9%;92,5%;0,296;87,1%
+2026-06-08;M4;A-1096;Teil D;Nacht;971;40;26;Wartung;249,7;Abgeschlossen;480;931;4,1%;94,6%;0,257;90,7%
+2026-06-09;M1;A-1097;Teil A;Früh;1308;27;13;Bedienfehler;376,3;In Bearbeitung;480;1281;2,1%;97,3%;0,288;95,3%
+2026-06-09;M1;A-1098;Teil A;Spät;1284;54;24;Kein Fehler;350,2;In Bearbeitung;480;1230;4,2%;95,0%;0,273;91,0%
+2026-06-09;M1;A-1099;Teil A;Nacht;1136;29;37;Materialfehler;305,7;Abgeschlossen;480;1107;2,6%;92,3%;0,269;89,9%
+2026-06-09;M2;A-1100;Teil B;Früh;731;45;65;Sensorfehler;218,4;Abgeschlossen;480;686;6,2%;86,5%;0,299;81,1%
+2026-06-09;M2;A-1101;Teil B;Spät;921;65;115;Sensorfehler;390,1;Offen;480;856;7,1%;76,0%;0,424;70,7%
+2026-06-09;M2;A-1102;Teil B;Nacht;779;75;130;Softwarefehler;332,9;Abgeschlossen;480;704;9,6%;72,9%;0,427;65,9%
+2026-06-09;M3;A-1103;Teil C;Früh;1067;62;42;Kein Fehler;328,3;Abgeschlossen;480;1005;5,8%;91,3%;0,308;85,9%
+2026-06-09;M3;A-1104;Teil C;Spät;1259;55;32;Kein Fehler;346,8;Abgeschlossen;480;1204;4,4%;93,3%;0,275;89,3%
+2026-06-09;M3;A-1105;Teil C;Nacht;1000;28;53;Kein Fehler;295,3;Abgeschlossen;480;972;2,8%;89,0%;0,295;86,5%
+2026-06-09;M4;A-1106;Teil D;Früh;1111;83;22;Bedienfehler;280,5;Abgeschlossen;480;1028;7,5%;95,4%;0,252;88,3%
+2026-06-09;M4;A-1107;Teil D;Spät;1146;61;80;Materialfehler;434,1;Abgeschlossen;480;1085;5,3%;83,3%;0,379;78,9%
+2026-06-09;M4;A-1108;Teil D;Nacht;964;44;80;Sensorfehler;352,0;Offen;480;920;4,6%;83,3%;0,365;79,5%
+2026-06-10;M1;A-1109;Teil A;Früh;1155;29;41;Softwarefehler;326,8;Offen;480;1126;2,5%;91,5%;0,283;89,2%
+2026-06-10;M1;A-1110;Teil A;Spät;1219;55;35;Bedienfehler;402,9;Abgeschlossen;480;1164;4,5%;92,7%;0,331;88,5%
+2026-06-10;M1;A-1111;Teil A;Nacht;1042;22;13;Kein Fehler;269,5;Abgeschlossen;480;1020;2,1%;97,3%;0,259;95,2%
+2026-06-10;M2;A-1112;Teil B;Früh;842;68;91;Wartung;346,1;Abgeschlossen;480;774;8,1%;81,0%;0,411;74,5%
+2026-06-10;M2;A-1113;Teil B;Spät;896;89;85;Sensorfehler;322,2;Abgeschlossen;480;807;9,9%;82,3%;0,360;74,1%
+2026-06-10;M2;A-1114;Teil B;Nacht;909;87;70;Sensorfehler;297,6;In Bearbeitung;480;822;9,6%;85,4%;0,327;77,2%
+2026-06-10;M3;A-1115;Teil C;Früh;1036;60;51;Softwarefehler;365,3;Abgeschlossen;480;976;5,8%;89,4%;0,353;84,2%
+2026-06-10;M3;A-1116;Teil C;Spät;1091;65;33;Kein Fehler;326,7;Offen;480;1026;6,0%;93,1%;0,299;87,6%
+2026-06-10;M3;A-1117;Teil C;Nacht;1092;39;57;Kein Fehler;374,1;Abgeschlossen;480;1053;3,6%;88,1%;0,343;85,0%
+2026-06-10;M4;A-1118;Teil D;Früh;948;51;77;Sensorfehler;323,9;Abgeschlossen;480;897;5,4%;84,0%;0,342;79,4%
+2026-06-10;M4;A-1119;Teil D;Spät;918;63;61;Softwarefehler;287,2;Abgeschlossen;480;855;6,9%;87,3%;0,313;81,3%
+2026-06-10;M4;A-1120;Teil D;Nacht;1084;67;80;Wartung;393,5;Abgeschlossen;480;1017;6,2%;83,3%;0,363;78,2%
+2026-06-11;M1;A-1121;Teil A;Früh;1096;35;19;Kein Fehler;352,8;Abgeschlossen;480;1061;3,2%;96,0%;0,322;93,0%
+2026-06-11;M1;A-1122;Teil A;Spät;1152;54;43;Kein Fehler;401,8;Abgeschlossen;480;1098;4,7%;91,0%;0,349;86,8%
+2026-06-11;M1;A-1123;Teil A;Nacht;1104;35;14;Softwarefehler;352,7;Abgeschlossen;480;1069;3,2%;97,1%;0,319;94,0%
+2026-06-11;M2;A-1124;Teil B;Früh;827;63;123;Sensorfehler;372,6;Offen;480;764;7,6%;74,4%;0,451;68,7%
+2026-06-11;M2;A-1125;Teil B;Spät;934;87;59;Sensorfehler;286,6;Offen;480;847;9,3%;87,7%;0,307;79,5%
+2026-06-11;M2;A-1126;Teil B;Nacht;936;76;67;Wartung;284,7;In Bearbeitung;480;860;8,1%;86,0%;0,304;79,1%
+2026-06-11;M3;A-1127;Teil C;Früh;1004;39;43;Materialfehler;273,2;Abgeschlossen;480;965;3,9%;91,0%;0,272;87,5%
+2026-06-11;M3;A-1128;Teil C;Spät;1191;71;64;Materialfehler;409,3;Abgeschlossen;480;1120;6,0%;86,7%;0,344;81,5%
+2026-06-11;M3;A-1129;Teil C;Nacht;1111;56;54;Materialfehler;329,0;Abgeschlossen;480;1055;5,0%;88,8%;0,296;84,3%
+2026-06-11;M4;A-1130;Teil D;Früh;990;49;29;Sensorfehler;306,5;Abgeschlossen;480;941;4,9%;94,0%;0,310;89,3%
+2026-06-11;M4;A-1131;Teil D;Spät;1075;54;52;Sensorfehler;321,3;In Bearbeitung;480;1021;5,0%;89,2%;0,299;84,7%
+2026-06-11;M4;A-1132;Teil D;Nacht;931;70;57;Kein Fehler;307,2;In Bearbeitung;480;861;7,5%;88,1%;0,330;81,5%
+2026-06-12;M1;A-1133;Teil A;Früh;1377;65;13;Materialfehler;358,0;Offen;480;1312;4,7%;97,3%;0,260;92,7%
+2026-06-12;M1;A-1134;Teil A;Spät;1160;43;24;Materialfehler;363,6;Abgeschlossen;480;1117;3,7%;95,0%;0,313;91,5%
+2026-06-12;M1;A-1135;Teil A;Nacht;1114;41;18;Wartung;331,2;Abgeschlossen;480;1073;3,7%;96,3%;0,297;92,7%
+2026-06-12;M2;A-1136;Teil B;Früh;1040;118;66;Sensorfehler;322,1;Abgeschlossen;480;922;11,3%;86,3%;0,310;76,5%
+2026-06-12;M2;A-1137;Teil B;Spät;942;82;101;Wartung;356,9;In Bearbeitung;480;860;8,7%;79,0%;0,379;72,1%
+2026-06-12;M2;A-1138;Teil B;Nacht;1041;111;98;Materialfehler;372,4;Abgeschlossen;480;930;10,7%;79,6%;0,358;71,1%
+2026-06-12;M3;A-1139;Teil C;Früh;1148;62;68;Softwarefehler;380,3;In Bearbeitung;480;1086;5,4%;85,8%;0,331;81,2%
+2026-06-12;M3;A-1140;Teil C;Spät;1039;31;59;Sensorfehler;306,5;Abgeschlossen;480;1008;3,0%;87,7%;0,295;85,1%
+2026-06-12;M3;A-1141;Teil C;Nacht;1214;76;65;Kein Fehler;408,8;Abgeschlossen;480;1138;6,3%;86,5%;0,337;81,0%
+2026-06-12;M4;A-1142;Teil D;Früh;1079;64;48;Bedienfehler;358,9;Abgeschlossen;480;1015;5,9%;90,0%;0,333;84,7%
+2026-06-12;M4;A-1143;Teil D;Spät;1009;37;34;Softwarefehler;332,4;Abgeschlossen;480;972;3,7%;92,9%;0,329;89,5%
+2026-06-12;M4;A-1144;Teil D;Nacht;967;45;78;Softwarefehler;335,9;Offen;480;922;4,7%;83,8%;0,347;79,9%
+2026-06-13;M1;A-1145;Teil A;Früh;1090;50;19;Materialfehler;295,5;Offen;480;1040;4,6%;96,0%;0,271;91,6%
+2026-06-13;M1;A-1146;Teil A;Spät;1108;34;23;Softwarefehler;285,7;Offen;480;1074;3,1%;95,2%;0,258;92,3%
+2026-06-13;M1;A-1147;Teil A;Nacht;1111;52;44;Materialfehler;394,2;Abgeschlossen;480;1059;4,7%;90,8%;0,355;86,6%
+2026-06-13;M2;A-1148;Teil B;Früh;1183;114;66;Bedienfehler;338,5;Offen;480;1069;9,6%;86,3%;0,286;77,9%
+2026-06-13;M2;A-1149;Teil B;Spät;1004;120;86;Wartung;368,9;Abgeschlossen;480;884;12,0%;82,1%;0,367;72,3%
+2026-06-13;M2;A-1150;Teil B;Nacht;773;56;84;Sensorfehler;263,3;In Bearbeitung;480;717;7,2%;82,5%;0,341;76,5%
+2026-06-13;M3;A-1151;Teil C;Früh;1259;81;34;Materialfehler;328,8;Offen;480;1178;6,4%;92,9%;0,261;86,9%
+2026-06-13;M3;A-1152;Teil C;Spät;1235;60;40;Kein Fehler;328,2;Abgeschlossen;480;1175;4,9%;91,7%;0,266;87,2%
+2026-06-13;M3;A-1153;Teil C;Nacht;987;54;32;Materialfehler;305,9;Offen;480;933;5,5%;93,3%;0,310;88,2%
+2026-06-13;M4;A-1154;Teil D;Früh;1046;66;25;Softwarefehler;291,1;Offen;480;980;6,3%;94,8%;0,278;88,8%
+2026-06-13;M4;A-1155;Teil D;Spät;1009;33;23;Materialfehler;327,2;Abgeschlossen;480;976;3,3%;95,2%;0,324;92,1%
+2026-06-13;M4;A-1156;Teil D;Nacht;869;39;30;Kein Fehler;274,2;Abgeschlossen;480;830;4,5%;93,8%;0,316;89,5%
+2026-06-14;M1;A-1157;Teil A;Früh;1154;33;30;Materialfehler;364,9;Abgeschlossen;480;1121;2,9%;93,8%;0,316;91,1%
+2026-06-14;M1;A-1158;Teil A;Spät;1246;50;45;Kein Fehler;343,9;Abgeschlossen;480;1196;4,0%;90,6%;0,276;87,0%
+2026-06-14;M1;A-1159;Teil A;Nacht;1123;33;39;Materialfehler;390,2;Abgeschlossen;480;1090;2,9%;91,9%;0,347;89,2%
+2026-06-14;M2;A-1160;Teil B;Früh;1013;55;115;Wartung;350,3;Abgeschlossen;480;958;5,4%;76,0%;0,346;71,9%
+2026-06-14;M2;A-1161;Teil B;Spät;927;82;71;Materialfehler;306,6;Offen;480;845;8,8%;85,2%;0,331;77,7%
+2026-06-14;M2;A-1162;Teil B;Nacht;914;101;109;Wartung;337,1;In Bearbeitung;480;813;11,1%;77,3%;0,369;68,8%
+2026-06-14;M3;A-1163;Teil C;Früh;1167;53;61;Kein Fehler;361,5;Abgeschlossen;480;1114;4,5%;87,3%;0,310;83,3%
+2026-06-14;M3;A-1164;Teil C;Spät;1051;50;42;Wartung;375,5;Offen;480;1001;4,8%;91,3%;0,357;86,9%
+2026-06-14;M3;A-1165;Teil C;Nacht;954;50;64;Materialfehler;264,4;Abgeschlossen;480;904;5,2%;86,7%;0,277;82,1%
+2026-06-14;M4;A-1166;Teil D;Früh;934;67;59;Sensorfehler;279,6;Abgeschlossen;480;867;7,2%;87,7%;0,299;81,4%
+2026-06-14;M4;A-1167;Teil D;Spät;1048;38;28;Bedienfehler;300,4;Abgeschlossen;480;1010;3,6%;94,2%;0,287;90,8%
+2026-06-14;M4;A-1168;Teil D;Nacht;903;40;67;Sensorfehler;325,2;In Bearbeitung;480;863;4,4%;86,0%;0,360;82,2%
+2026-06-15;M1;A-1169;Teil A;Früh;1231;25;19;Materialfehler;351,5;Abgeschlossen;480;1206;2,0%;96,0%;0,286;94,1%
+2026-06-15;M1;A-1170;Teil A;Spät;1381;31;27;Sensorfehler;355,9;Abgeschlossen;480;1350;2,2%;94,4%;0,258;92,3%
+2026-06-15;M1;A-1171;Teil A;Nacht;1180;39;41;Kein Fehler;336,9;Abgeschlossen;480;1141;3,3%;91,5%;0,286;88,4%
+2026-06-15;M2;A-1172;Teil B;Früh;947;98;72;Sensorfehler;314,8;Abgeschlossen;480;849;10,3%;85,0%;0,332;76,2%
+2026-06-15;M2;A-1173;Teil B;Spät;1031;79;71;Wartung;316,0;Offen;480;952;7,7%;85,2%;0,306;78,7%
+2026-06-15;M2;A-1174;Teil B;Nacht;732;59;60;Sensorfehler;234,4;Abgeschlossen;480;673;8,1%;87,5%;0,320;80,4%
+2026-06-15;M3;A-1175;Teil C;Früh;1199;64;50;Materialfehler;405,8;Abgeschlossen;480;1135;5,3%;89,6%;0,338;84,8%
+2026-06-15;M3;A-1176;Teil C;Spät;1130;70;69;Kein Fehler;343,5;Offen;480;1060;6,2%;85,6%;0,304;80,3%
+2026-06-15;M3;A-1177;Teil C;Nacht;1058;30;58;Softwarefehler;301,6;Abgeschlossen;480;1028;2,8%;87,9%;0,285;85,4%
+2026-06-15;M4;A-1178;Teil D;Früh;1203;64;87;Softwarefehler;441,7;Abgeschlossen;480;1139;5,3%;81,9%;0,367;77,5%
+2026-06-15;M4;A-1179;Teil D;Spät;928;38;38;Kein Fehler;291,2;Abgeschlossen;480;890;4,1%;92,1%;0,314;88,3%
+2026-06-15;M4;A-1180;Teil D;Nacht;874;44;83;Bedienfehler;340,0;Abgeschlossen;480;830;5,0%;82,7%;0,389;78,5%
+2026-06-16;M1;A-1181;Teil A;Früh;1338;61;30;Materialfehler;364,1;Abgeschlossen;480;1277;4,6%;93,8%;0,272;89,5%
+2026-06-16;M1;A-1182;Teil A;Spät;1290;35;13;Kein Fehler;310,4;Abgeschlossen;480;1255;2,7%;97,3%;0,241;94,7%
+2026-06-16;M1;A-1183;Teil A;Nacht;1069;19;28;Wartung;313,7;Offen;480;1050;1,8%;94,2%;0,293;92,5%
+2026-06-16;M2;A-1184;Teil B;Früh;879;72;60;Wartung;274,7;Offen;480;807;8,2%;87,5%;0,313;80,3%
+2026-06-16;M2;A-1185;Teil B;Spät;1083;127;74;Sensorfehler;323,0;In Bearbeitung;480;956;11,7%;84,6%;0,298;74,7%
+2026-06-16;M2;A-1186;Teil B;Nacht;655;44;60;Sensorfehler;217,2;Abgeschlossen;480;611;6,7%;87,5%;0,332;81,6%
+2026-06-16;M3;A-1187;Teil C;Früh;1107;68;48;Sensorfehler;351,1;Offen;480;1039;6,1%;90,0%;0,317;84,5%
+2026-06-16;M3;A-1188;Teil C;Spät;1093;31;46;Bedienfehler;363,7;Abgeschlossen;480;1062;2,8%;90,4%;0,333;87,9%
+2026-06-16;M3;A-1189;Teil C;Nacht;1083;65;63;Sensorfehler;401,3;Abgeschlossen;480;1018;6,0%;86,9%;0,371;81,7%
+2026-06-16;M4;A-1190;Teil D;Früh;1114;40;70;Bedienfehler;374,3;Abgeschlossen;480;1074;3,6%;85,4%;0,336;82,3%
+2026-06-16;M4;A-1191;Teil D;Spät;1040;69;62;Bedienfehler;343,5;In Bearbeitung;480;971;6,6%;87,1%;0,330;81,3%
+2026-06-16;M4;A-1192;Teil D;Nacht;829;44;74;Kein Fehler;313,8;Abgeschlossen;480;785;5,3%;84,6%;0,379;80,1%
+2026-06-17;M1;A-1193;Teil A;Früh;1205;26;41;Softwarefehler;366,0;Abgeschlossen;480;1179;2,2%;91,5%;0,304;89,5%
+2026-06-17;M1;A-1194;Teil A;Spät;1402;23;43;Kein Fehler;370,2;Abgeschlossen;480;1379;1,6%;91,0%;0,264;89,5%
+2026-06-17;M1;A-1195;Teil A;Nacht;1267;27;20;Materialfehler;310,8;Abgeschlossen;480;1240;2,1%;95,8%;0,245;93,8%
+2026-06-17;M2;A-1196;Teil B;Früh;867;102;85;Materialfehler;315,0;In Bearbeitung;480;765;11,8%;82,3%;0,363;72,6%
+2026-06-17;M2;A-1197;Teil B;Spät;993;71;85;Wartung;405,7;Abgeschlossen;480;922;7,2%;82,3%;0,409;76,4%
+2026-06-17;M2;A-1198;Teil B;Nacht;799;83;114;Wartung;282,0;Offen;480;716;10,4%;76,3%;0,353;68,3%
+2026-06-17;M3;A-1199;Teil C;Früh;1004;57;37;Kein Fehler;301,8;Abgeschlossen;480;947;5,7%;92,3%;0,301;87,1%
+2026-06-17;M3;A-1200;Teil C;Spät;977;58;58;Kein Fehler;309,2;Offen;480;919;5,9%;87,9%;0,316;82,7%
+2026-06-17;M3;A-1201;Teil C;Nacht;1106;64;34;Kein Fehler;372,5;In Bearbeitung;480;1042;5,8%;92,9%;0,337;87,5%
+2026-06-17;M4;A-1202;Teil D;Früh;879;46;70;Kein Fehler;268,0;In Bearbeitung;480;833;5,2%;85,4%;0,305;80,9%
+2026-06-17;M4;A-1203;Teil D;Spät;1098;74;32;Bedienfehler;363,9;In Bearbeitung;480;1024;6,7%;93,3%;0,331;87,0%
+2026-06-17;M4;A-1204;Teil D;Nacht;1022;66;37;Materialfehler;337,3;Abgeschlossen;480;956;6,5%;92,3%;0,330;86,3%
+2026-06-18;M1;A-1205;Teil A;Früh;1206;53;23;Sensorfehler;324,3;Abgeschlossen;480;1153;4,4%;95,2%;0,269;91,0%
+2026-06-18;M1;A-1206;Teil A;Spät;1242;29;13;Materialfehler;305,7;Abgeschlossen;480;1213;2,3%;97,3%;0,246;95,0%
+2026-06-18;M1;A-1207;Teil A;Nacht;1152;41;41;Kein Fehler;345,1;Abgeschlossen;480;1111;3,6%;91,5%;0,300;88,2%
+2026-06-18;M2;A-1208;Teil B;Früh;1000;90;85;Sensorfehler;338,0;Offen;480;910;9,0%;82,3%;0,338;74,9%
+2026-06-18;M2;A-1209;Teil B;Spät;1131;100;122;Wartung;353,9;Offen;480;1031;8,8%;74,6%;0,313;68,0%
+2026-06-18;M2;A-1210;Teil B;Nacht;897;61;102;Kein Fehler;330,0;In Bearbeitung;480;836;6,8%;78,8%;0,368;73,4%
+2026-06-18;M3;A-1211;Teil C;Früh;1176;34;65;Materialfehler;363,9;Offen;480;1142;2,9%;86,5%;0,309;84,0%
+2026-06-18;M3;A-1212;Teil C;Spät;1182;52;68;Bedienfehler;394,8;Abgeschlossen;480;1130;4,4%;85,8%;0,334;82,1%
+2026-06-18;M3;A-1213;Teil C;Nacht;1089;29;54;Kein Fehler;320,8;Offen;480;1060;2,7%;88,8%;0,295;86,4%
+2026-06-18;M4;A-1214;Teil D;Früh;998;51;89;Kein Fehler;345,8;Offen;480;947;5,1%;81,5%;0,346;77,3%
+2026-06-18;M4;A-1215;Teil D;Spät;922;64;26;Sensorfehler;300,7;Abgeschlossen;480;858;6,9%;94,6%;0,326;88,0%
+2026-06-18;M4;A-1216;Teil D;Nacht;1105;50;69;Kein Fehler;358,2;Offen;480;1055;4,5%;85,6%;0,324;81,8%
+2026-06-19;M1;A-1217;Teil A;Früh;1116;48;27;Materialfehler;330,2;Abgeschlossen;480;1068;4,3%;94,4%;0,296;90,3%
+2026-06-19;M1;A-1218;Teil A;Spät;1149;30;15;Kein Fehler;347,5;Abgeschlossen;480;1119;2,6%;96,9%;0,302;94,3%
+2026-06-19;M1;A-1219;Teil A;Nacht;958;26;38;Kein Fehler;285,4;Offen;480;932;2,7%;92,1%;0,298;89,6%
+2026-06-19;M2;A-1220;Teil B;Früh;1205;67;62;Bedienfehler;420,3;Abgeschlossen;480;1138;5,6%;87,1%;0,349;82,2%
+2026-06-19;M2;A-1221;Teil B;Spät;982;59;58;Materialfehler;336,4;In Bearbeitung;480;923;6,0%;87,9%;0,343;82,6%
+2026-06-19;M2;A-1222;Teil B;Nacht;881;103;104;Kein Fehler;313,5;Abgeschlossen;480;778;11,7%;78,3%;0,356;69,2%
+2026-06-19;M3;A-1223;Teil C;Früh;1015;56;53;Materialfehler;286,4;Abgeschlossen;480;959;5,5%;89,0%;0,282;84,1%
+2026-06-19;M3;A-1224;Teil C;Spät;1197;54;36;Sensorfehler;327,1;Abgeschlossen;480;1143;4,5%;92,5%;0,273;88,3%
+2026-06-19;M3;A-1225;Teil C;Nacht;1090;37;53;Materialfehler;292,9;Abgeschlossen;480;1053;3,4%;89,0%;0,269;85,9%
+2026-06-19;M4;A-1226;Teil D;Früh;1049;74;42;Materialfehler;348,0;Abgeschlossen;480;975;7,1%;91,3%;0,332;84,8%
+2026-06-19;M4;A-1227;Teil D;Spät;1030;62;60;Bedienfehler;307,0;Abgeschlossen;480;968;6,0%;87,5%;0,298;82,2%
+2026-06-19;M4;A-1228;Teil D;Nacht;1039;68;42;Bedienfehler;282,3;Abgeschlossen;480;971;6,5%;91,3%;0,272;85,3%
+2026-06-20;M1;A-1229;Teil A;Früh;1287;20;41;Sensorfehler;389,5;Abgeschlossen;480;1267;1,6%;91,5%;0,303;90,0%
+2026-06-20;M1;A-1230;Teil A;Spät;1142;33;29;Materialfehler;326,5;Abgeschlossen;480;1109;2,9%;94,0%;0,286;91,2%
+2026-06-20;M1;A-1231;Teil A;Nacht;1043;20;14;Kein Fehler;265,9;Abgeschlossen;480;1023;1,9%;97,1%;0,255;95,2%
+2026-06-20;M2;A-1232;Teil B;Früh;973;92;125;Sensorfehler;392,5;In Bearbeitung;480;881;9,5%;74,0%;0,403;67,0%
+2026-06-20;M2;A-1233;Teil B;Spät;1060;115;62;Materialfehler;331,6;Abgeschlossen;480;945;10,8%;87,1%;0,313;77,6%
+2026-06-20;M2;A-1234;Teil B;Nacht;1052;119;121;Wartung;402,6;Abgeschlossen;480;933;11,3%;74,8%;0,383;66,3%
+2026-06-20;M3;A-1235;Teil C;Früh;1043;52;33;Materialfehler;314,3;Abgeschlossen;480;991;5,0%;93,1%;0,301;88,5%
+2026-06-20;M3;A-1236;Teil C;Spät;1026;55;64;Materialfehler;351,7;Offen;480;971;5,4%;86,7%;0,343;82,0%
+2026-06-20;M3;A-1237;Teil C;Nacht;1024;29;26;Softwarefehler;310,9;Offen;480;995;2,8%;94,6%;0,304;91,9%
+2026-06-20;M4;A-1238;Teil D;Früh;1111;58;23;Bedienfehler;369,4;Abgeschlossen;480;1053;5,2%;95,2%;0,332;90,2%
+2026-06-20;M4;A-1239;Teil D;Spät;953;41;71;Kein Fehler;298,0;Abgeschlossen;480;912;4,3%;85,2%;0,313;81,5%
+2026-06-20;M4;A-1240;Teil D;Nacht;1004;69;60;Sensorfehler;306,5;In Bearbeitung;480;935;6,9%;87,5%;0,305;81,5%
+2026-06-21;M1;A-1241;Teil A;Früh;1320;44;33;Kein Fehler;337,8;Abgeschlossen;480;1276;3,3%;93,1%;0,256;90,0%
+2026-06-21;M1;A-1242;Teil A;Spät;1318;60;34;Kein Fehler;443,8;In Bearbeitung;480;1258;4,6%;92,9%;0,337;88,7%
+2026-06-21;M1;A-1243;Teil A;Nacht;969;21;30;Kein Fehler;282,9;In Bearbeitung;480;948;2,2%;93,8%;0,292;91,7%
+2026-06-21;M2;A-1244;Teil B;Früh;988;84;105;Softwarefehler;314,3;Abgeschlossen;480;904;8,5%;78,1%;0,318;71,5%
+2026-06-21;M2;A-1245;Teil B;Spät;947;87;118;Wartung;295,5;Offen;480;860;9,2%;75,4%;0,312;68,5%
+2026-06-21;M2;A-1246;Teil B;Nacht;885;89;88;Wartung;309,6;Abgeschlossen;480;796;10,1%;81,7%;0,350;73,5%
+2026-06-21;M3;A-1247;Teil C;Früh;1011;40;37;Kein Fehler;340,0;Abgeschlossen;480;971;4,0%;92,3%;0,336;88,6%
+2026-06-21;M3;A-1248;Teil C;Spät;1154;34;64;Softwarefehler;393,0;Abgeschlossen;480;1120;2,9%;86,7%;0,341;84,1%
+2026-06-21;M3;A-1249;Teil C;Nacht;1002;55;48;Kein Fehler;276,4;Abgeschlossen;480;947;5,5%;90,0%;0,276;85,1%
+2026-06-21;M4;A-1250;Teil D;Früh;1049;56;80;Kein Fehler;339,2;In Bearbeitung;480;993;5,3%;83,3%;0,323;78,9%
+2026-06-21;M4;A-1251;Teil D;Spät;1025;38;60;Softwarefehler;361,3;Offen;480;987;3,7%;87,5%;0,352;84,3%
+2026-06-21;M4;A-1252;Teil D;Nacht;1043;54;58;Kein Fehler;293,7;Abgeschlossen;480;989;5,2%;87,9%;0,282;83,4%
+2026-06-22;M1;A-1253;Teil A;Früh;1350;58;29;Materialfehler;456,1;Abgeschlossen;480;1292;4,3%;94,0%;0,338;89,9%
+2026-06-22;M1;A-1254;Teil A;Spät;1267;51;24;Materialfehler;384,1;Abgeschlossen;480;1216;4,0%;95,0%;0,303;91,2%
+2026-06-22;M1;A-1255;Teil A;Nacht;1191;24;34;Materialfehler;299,4;Abgeschlossen;480;1167;2,0%;92,9%;0,251;91,0%
+2026-06-22;M2;A-1256;Teil B;Früh;936;74;74;Sensorfehler;324,7;Offen;480;862;7,9%;84,6%;0,347;77,9%
+2026-06-22;M2;A-1257;Teil B;Spät;1052;105;62;Materialfehler;344,2;Offen;480;947;10,0%;87,1%;0,327;78,4%
+2026-06-22;M2;A-1258;Teil B;Nacht;872;99;113;Sensorfehler;366,5;Abgeschlossen;480;773;11,4%;76,5%;0,420;67,8%
+2026-06-22;M3;A-1259;Teil C;Früh;1190;68;66;Kein Fehler;376,0;Abgeschlossen;480;1122;5,7%;86,3%;0,316;81,3%
+2026-06-22;M3;A-1260;Teil C;Spät;1100;61;44;Bedienfehler;336,1;Abgeschlossen;480;1039;5,5%;90,8%;0,306;85,8%
+2026-06-22;M3;A-1261;Teil C;Nacht;1127;70;60;Wartung;363,0;Abgeschlossen;480;1057;6,2%;87,5%;0,322;82,1%
+2026-06-22;M4;A-1262;Teil D;Früh;1143;83;64;Wartung;351,9;Abgeschlossen;480;1060;7,3%;86,7%;0,308;80,4%
+2026-06-22;M4;A-1263;Teil D;Spät;1087;78;64;Bedienfehler;330,1;Offen;480;1009;7,2%;86,7%;0,304;80,4%
+2026-06-22;M4;A-1264;Teil D;Nacht;1130;41;54;Bedienfehler;333,3;Abgeschlossen;480;1089;3,6%;88,8%;0,295;85,5%
+2026-06-23;M1;A-1265;Teil A;Früh;1200;27;43;Kein Fehler;374,6;Abgeschlossen;480;1173;2,3%;91,0%;0,312;89,0%
+2026-06-23;M1;A-1266;Teil A;Spät;1339;66;45;Kein Fehler;449,4;Abgeschlossen;480;1273;4,9%;90,6%;0,336;86,2%
+2026-06-23;M1;A-1267;Teil A;Nacht;1293;54;22;Kein Fehler;387,4;Abgeschlossen;480;1239;4,2%;95,4%;0,300;91,4%
+2026-06-23;M2;A-1268;Teil B;Früh;1005;114;59;Sensorfehler;309,1;In Bearbeitung;480;891;11,3%;87,7%;0,308;77,8%
+2026-06-23;M2;A-1269;Teil B;Spät;1001;105;105;Sensorfehler;304,9;Offen;480;896;10,5%;78,1%;0,305;69,9%
+2026-06-23;M2;A-1270;Teil B;Nacht;820;94;68;Sensorfehler;291,3;Abgeschlossen;480;726;11,5%;85,8%;0,355;76,0%
+2026-06-23;M3;A-1271;Teil C;Früh;1160;68;33;Materialfehler;336,3;Abgeschlossen;480;1092;5,9%;93,1%;0,290;87,7%
+2026-06-23;M3;A-1272;Teil C;Spät;1154;30;36;Sensorfehler;357,6;Abgeschlossen;480;1124;2,6%;92,5%;0,310;90,1%
+2026-06-23;M3;A-1273;Teil C;Nacht;992;59;64;Softwarefehler;327,0;Offen;480;933;5,9%;86,7%;0,330;81,5%
+2026-06-23;M4;A-1274;Teil D;Früh;1046;54;37;Softwarefehler;305,1;Abgeschlossen;480;992;5,2%;92,3%;0,292;87,5%
+2026-06-23;M4;A-1275;Teil D;Spät;1180;86;54;Sensorfehler;374,0;Offen;480;1094;7,3%;88,8%;0,317;82,3%
+2026-06-23;M4;A-1276;Teil D;Nacht;975;50;35;Kein Fehler;341,4;Offen;480;925;5,1%;92,7%;0,350;88,0%
+2026-06-24;M1;A-1277;Teil A;Früh;1207;47;29;Materialfehler;404,4;In Bearbeitung;480;1160;3,9%;94,0%;0,335;90,3%
+2026-06-24;M1;A-1278;Teil A;Spät;1297;53;39;Materialfehler;392,9;Abgeschlossen;480;1244;4,1%;91,9%;0,303;88,1%
+2026-06-24;M1;A-1279;Teil A;Nacht;1098;47;44;Bedienfehler;366,2;Abgeschlossen;480;1051;4,3%;90,8%;0,334;86,9%
+2026-06-24;M2;A-1280;Teil B;Früh;840;83;122;Sensorfehler;299,0;Offen;480;757;9,9%;74,6%;0,356;67,2%
+2026-06-24;M2;A-1281;Teil B;Spät;1009;65;119;Materialfehler;404,5;Abgeschlossen;480;944;6,4%;75,2%;0,401;70,4%
+2026-06-24;M2;A-1282;Teil B;Nacht;797;45;117;Materialfehler;310,4;In Bearbeitung;480;752;5,6%;75,6%;0,389;71,4%
+2026-06-24;M3;A-1283;Teil C;Früh;1113;53;54;Materialfehler;308,6;Abgeschlossen;480;1060;4,8%;88,8%;0,277;84,5%
+2026-06-24;M3;A-1284;Teil C;Spät;1137;55;38;Kein Fehler;309,7;Abgeschlossen;480;1082;4,8%;92,1%;0,272;87,6%
+2026-06-24;M3;A-1285;Teil C;Nacht;1051;68;29;Materialfehler;329,6;Abgeschlossen;480;983;6,5%;94,0%;0,314;87,9%
+2026-06-24;M4;A-1286;Teil D;Früh;1093;51;73;Wartung;394,6;Abgeschlossen;480;1042;4,7%;84,8%;0,361;80,8%
+2026-06-24;M4;A-1287;Teil D;Spät;1002;61;30;Bedienfehler;271,2;Abgeschlossen;480;941;6,1%;93,8%;0,271;88,0%
+2026-06-24;M4;A-1288;Teil D;Nacht;897;32;87;Softwarefehler;361,9;In Bearbeitung;480;865;3,6%;81,9%;0,403;79,0%
+2026-06-25;M1;A-1289;Teil A;Früh;1280;49;39;Sensorfehler;360,2;Abgeschlossen;480;1231;3,8%;91,9%;0,281;88,4%
+2026-06-25;M1;A-1290;Teil A;Spät;1189;19;17;Materialfehler;391,2;Abgeschlossen;480;1170;1,6%;96,5%;0,329;94,9%
+2026-06-25;M1;A-1291;Teil A;Nacht;1035;23;25;Kein Fehler;266,2;Abgeschlossen;480;1012;2,2%;94,8%;0,257;92,7%
+2026-06-25;M2;A-1292;Teil B;Früh;869;70;106;Materialfehler;322,5;In Bearbeitung;480;799;8,1%;77,9%;0,371;71,6%
+2026-06-25;M2;A-1293;Teil B;Spät;813;54;92;Wartung;305,9;Offen;480;759;6,6%;80,8%;0,376;75,5%
+2026-06-25;M2;A-1294;Teil B;Nacht;801;95;73;Materialfehler;265,0;Abgeschlossen;480;706;11,9%;84,8%;0,331;74,7%
+2026-06-25;M3;A-1295;Teil C;Früh;1025;62;62;Softwarefehler;391,5;Abgeschlossen;480;963;6,0%;87,1%;0,382;81,8%
+2026-06-25;M3;A-1296;Teil C;Spät;1166;47;67;Materialfehler;356,6;Abgeschlossen;480;1119;4,0%;86,0%;0,306;82,6%
+2026-06-25;M3;A-1297;Teil C;Nacht;986;54;36;Materialfehler;336,0;Offen;480;932;5,5%;92,5%;0,341;87,4%
+2026-06-25;M4;A-1298;Teil D;Früh;1184;87;72;Bedienfehler;343,0;Abgeschlossen;480;1097;7,3%;85,0%;0,290;78,8%
+2026-06-25;M4;A-1299;Teil D;Spät;1040;74;30;Wartung;291,5;Abgeschlossen;480;966;7,1%;93,8%;0,280;87,1%
+2026-06-25;M4;A-1300;Teil D;Nacht;908;63;25;Kein Fehler;288,9;In Bearbeitung;480;845;6,9%;94,8%;0,318;88,2%
+2026-06-26;M1;A-1301;Teil A;Früh;1302;29;40;Wartung;359,5;Abgeschlossen;480;1273;2,2%;91,7%;0,276;89,6%
+2026-06-26;M1;A-1302;Teil A;Spät;1216;57;40;Materialfehler;348,8;Abgeschlossen;480;1159;4,7%;91,7%;0,287;87,4%
+2026-06-26;M1;A-1303;Teil A;Nacht;1105;47;30;Kein Fehler;329,1;Abgeschlossen;480;1058;4,3%;93,8%;0,298;89,8%
+2026-06-26;M2;A-1304;Teil B;Früh;1004;107;67;Wartung;301,5;In Bearbeitung;480;897;10,7%;86,0%;0,300;76,9%
+2026-06-26;M2;A-1305;Teil B;Spät;992;78;95;Materialfehler;392,1;Abgeschlossen;480;914;7,9%;80,2%;0,395;73,9%
+2026-06-26;M2;A-1306;Teil B;Nacht;929;66;108;Sensorfehler;331,2;Abgeschlossen;480;863;7,1%;77,5%;0,357;72,0%
+2026-06-26;M3;A-1307;Teil C;Früh;1221;62;60;Bedienfehler;399,0;Abgeschlossen;480;1159;5,1%;87,5%;0,327;83,1%
+2026-06-26;M3;A-1308;Teil C;Spät;908;49;35;Sensorfehler;274,9;Abgeschlossen;480;859;5,4%;92,7%;0,303;87,7%
+2026-06-26;M3;A-1309;Teil C;Nacht;1049;68;59;Softwarefehler;349,7;Abgeschlossen;480;981;6,5%;87,7%;0,333;82,0%
+2026-06-26;M4;A-1310;Teil D;Früh;1020;50;20;Wartung;309,6;Abgeschlossen;480;970;4,9%;95,8%;0,304;91,1%
+2026-06-26;M4;A-1311;Teil D;Spät;1231;62;84;Kein Fehler;399,0;Offen;480;1169;5,0%;82,5%;0,324;78,3%
+2026-06-26;M4;A-1312;Teil D;Nacht;885;49;88;Kein Fehler;321,0;Abgeschlossen;480;836;5,5%;81,7%;0,363;77,1%
+2026-06-27;M1;A-1313;Teil A;Früh;1302;42;11;Materialfehler;416,0;Abgeschlossen;480;1260;3,2%;97,7%;0,320;94,6%
+2026-06-27;M1;A-1314;Teil A;Spät;1229;27;25;Sensorfehler;330,7;Offen;480;1202;2,2%;94,8%;0,269;92,7%
+2026-06-27;M1;A-1315;Teil A;Nacht;1125;55;33;Kein Fehler;360,7;Abgeschlossen;480;1070;4,9%;93,1%;0,321;88,6%
+2026-06-27;M2;A-1316;Teil B;Früh;878;50;59;Sensorfehler;236,2;Offen;480;828;5,7%;87,7%;0,269;82,7%
+2026-06-27;M2;A-1317;Teil B;Spät;828;46;76;Wartung;341,8;Offen;480;782;5,6%;84,2%;0,413;79,5%
+2026-06-27;M2;A-1318;Teil B;Nacht;1090;72;60;Wartung;346,1;Offen;480;1018;6,6%;87,5%;0,318;81,7%
+2026-06-27;M3;A-1319;Teil C;Früh;1089;57;29;Kein Fehler;348,6;Abgeschlossen;480;1032;5,2%;94,0%;0,320;89,0%
+2026-06-27;M3;A-1320;Teil C;Spät;1072;52;38;Wartung;305,7;Abgeschlossen;480;1020;4,9%;92,1%;0,285;87,6%
+2026-06-27;M3;A-1321;Teil C;Nacht;980;47;35;Materialfehler;292,3;Offen;480;933;4,8%;92,7%;0,298;88,3%
+2026-06-27;M4;A-1322;Teil D;Früh;949;50;30;Softwarefehler;285,7;Abgeschlossen;480;899;5,3%;93,8%;0,301;88,8%
+2026-06-27;M4;A-1323;Teil D;Spät;1128;65;63;Bedienfehler;384,9;Abgeschlossen;480;1063;5,8%;86,9%;0,341;81,9%
+2026-06-27;M4;A-1324;Teil D;Nacht;950;49;77;Sensorfehler;325,3;In Bearbeitung;480;901;5,2%;84,0%;0,342;79,6%
+2026-06-28;M1;A-1325;Teil A;Früh;1241;22;34;Materialfehler;334,2;Offen;480;1219;1,8%;92,9%;0,269;91,3%
+2026-06-28;M1;A-1326;Teil A;Spät;1213;50;19;Kein Fehler;292,6;Abgeschlossen;480;1163;4,1%;96,0%;0,241;92,1%
+2026-06-28;M1;A-1327;Teil A;Nacht;1045;44;33;Kein Fehler;307,1;Abgeschlossen;480;1001;4,2%;93,1%;0,294;89,2%
+2026-06-28;M2;A-1328;Teil B;Früh;998;75;66;Sensorfehler;306,9;Offen;480;923;7,5%;86,3%;0,308;79,8%
+2026-06-28;M2;A-1329;Teil B;Spät;687;54;92;Wartung;247,8;Offen;480;633;7,9%;80,8%;0,361;74,5%
+2026-06-28;M2;A-1330;Teil B;Nacht;770;48;103;Sensorfehler;249,0;Abgeschlossen;480;722;6,2%;78,5%;0,323;73,6%
+2026-06-28;M3;A-1331;Teil C;Früh;1119;47;42;Materialfehler;356,3;Abgeschlossen;480;1072;4,2%;91,3%;0,318;87,4%
+2026-06-28;M3;A-1332;Teil C;Spät;1187;51;37;Kein Fehler;352,5;Abgeschlossen;480;1136;4,3%;92,3%;0,297;88,3%
+2026-06-28;M3;A-1333;Teil C;Nacht;1101;63;49;Kein Fehler;378,3;Abgeschlossen;480;1038;5,7%;89,8%;0,344;84,7%
+2026-06-28;M4;A-1334;Teil D;Früh;886;51;61;Bedienfehler;263,0;Abgeschlossen;480;835;5,8%;87,3%;0,297;82,3%
+2026-06-28;M4;A-1335;Teil D;Spät;990;43;60;Bedienfehler;320,6;Abgeschlossen;480;947;4,3%;87,5%;0,324;83,7%
+2026-06-28;M4;A-1336;Teil D;Nacht;935;43;70;Softwarefehler;341,5;Abgeschlossen;480;892;4,6%;85,4%;0,365;81,5%
+2026-06-29;M1;A-1337;Teil A;Früh;1290;21;45;Materialfehler;417,6;In Bearbeitung;480;1269;1,6%;90,6%;0,324;89,1%
+2026-06-29;M1;A-1338;Teil A;Spät;1405;54;36;Kein Fehler;376,4;Abgeschlossen;480;1351;3,8%;92,5%;0,268;88,9%
+2026-06-29;M1;A-1339;Teil A;Nacht;1059;45;37;Kein Fehler;330,8;In Bearbeitung;480;1014;4,2%;92,3%;0,312;88,4%
+2026-06-29;M2;A-1340;Teil B;Früh;961;85;108;Wartung;387,3;Abgeschlossen;480;876;8,8%;77,5%;0,403;70,6%
+2026-06-29;M2;A-1341;Teil B;Spät;1012;58;65;Sensorfehler;341,7;Offen;480;954;5,7%;86,5%;0,338;81,5%
+2026-06-29;M2;A-1342;Teil B;Nacht;981;115;106;Sensorfehler;294,3;In Bearbeitung;480;866;11,7%;77,9%;0,300;68,8%
+2026-06-29;M3;A-1343;Teil C;Früh;1032;47;39;Materialfehler;311,3;Abgeschlossen;480;985;4,6%;91,9%;0,302;87,7%
+2026-06-29;M3;A-1344;Teil C;Spät;1075;57;62;Kein Fehler;335,9;In Bearbeitung;480;1018;5,3%;87,1%;0,312;82,5%
+2026-06-29;M3;A-1345;Teil C;Nacht;992;29;30;Softwarefehler;270,3;Abgeschlossen;480;963;2,9%;93,8%;0,272;91,0%
+2026-06-29;M4;A-1346;Teil D;Früh;1141;39;80;Bedienfehler;311,5;Abgeschlossen;480;1102;3,4%;83,3%;0,273;80,5%
+2026-06-29;M4;A-1347;Teil D;Spät;1114;35;34;Sensorfehler;358,0;Abgeschlossen;480;1079;3,1%;92,9%;0,321;90,0%
+2026-06-29;M4;A-1348;Teil D;Nacht;768;29;90;Bedienfehler;259,5;In Bearbeitung;480;739;3,8%;81,3%;0,338;78,2%
+2026-06-30;M1;A-1349;Teil A;Früh;1235;27;21;Materialfehler;349,9;Abgeschlossen;480;1208;2,2%;95,6%;0,283;93,5%
+2026-06-30;M1;A-1350;Teil A;Spät;1064;42;10;Kein Fehler;327,5;Abgeschlossen;480;1022;3,9%;97,9%;0,308;94,1%
+2026-06-30;M1;A-1351;Teil A;Nacht;1164;50;16;Sensorfehler;350,7;Abgeschlossen;480;1114;4,3%;96,7%;0,301;92,5%
+2026-06-30;M2;A-1352;Teil B;Früh;991;91;95;Materialfehler;354,7;Offen;480;900;9,2%;80,2%;0,358;72,8%
+2026-06-30;M2;A-1353;Teil B;Spät;921;99;77;Wartung;266,9;Abgeschlossen;480;822;10,7%;84,0%;0,290;74,9%
+2026-06-30;M2;A-1354;Teil B;Nacht;849;49;94;Sensorfehler;305,6;Abgeschlossen;480;800;5,8%;80,4%;0,360;75,8%
+2026-06-30;M3;A-1355;Teil C;Früh;1074;43;61;Kein Fehler;394,5;Abgeschlossen;480;1031;4,0%;87,3%;0,367;83,8%
+2026-06-30;M3;A-1356;Teil C;Spät;998;36;56;Kein Fehler;342,3;Offen;480;962;3,6%;88,3%;0,343;85,1%
+2026-06-30;M3;A-1357;Teil C;Nacht;909;40;25;Kein Fehler;262,4;Abgeschlossen;480;869;4,4%;94,8%;0,289;90,6%
+2026-06-30;M4;A-1358;Teil D;Früh;1000;52;76;Kein Fehler;349,8;Abgeschlossen;480;948;5,2%;84,2%;0,350;79,8%
+2026-06-30;M4;A-1359;Teil D;Spät;908;36;55;Kein Fehler;293,7;In Bearbeitung;480;872;4,0%;88,5%;0,323;85,0%
+2026-06-30;M4;A-1360;Teil D;Nacht;903;38;34;Bedienfehler;284,2;In Bearbeitung;480;865;4,2%;92,9%;0,315;89,0%
